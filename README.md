@@ -80,47 +80,41 @@ The project follows the complete data analytics lifecycle:
 ---
 
 # Project Structure
-BLUESTOCK_MF_CAPSTONE
 
+```
+BLUESTOCK_MF_CAPSTONE
 │
 ├── dashboard
-│ └── app.py
+│   └── app.py
 │
 ├── data
-│ │
-│ ├── raw
-│ │
-│ ├── processed
-│ │
-│ └── db
-│ └── bluestock_mf.db
+│   ├── raw
+│   ├── processed
+│   └── db
+│       └── bluestock_mf.db
 │
 ├── notebooks
-│ │
-│ ├── 01_data_ingestion.ipynb
-│ ├── 02_data_cleaning.ipynb
-│ └── mutual_fund_analysis.ipynb
+│   ├── 01_data_ingestion.ipynb
+│   ├── 02_data_cleaning.ipynb
+│   └── mutual_fund_analysis.ipynb
 │
 ├── scripts
-│ │
-│ ├── data_ingestion.py
-│ ├── load_database.py
-│ ├── check_database.py
-│ └── run_queries.py
+│   ├── data_ingestion.py
+│   ├── load_database.py
+│   ├── check_database.py
+│   └── run_queries.py
 │
 ├── sql
-│ │
-│ ├── schema.sql
-│ └── queries.sql
+│   ├── schema.sql
+│   └── queries.sql
 │
 ├── reports
-│ └── data_quality_report.md
+│   └── data_quality_report.md
 │
 ├── requirements.txt
 │
 └── README.md
-
----
+```
 
 # Database Design
 
